@@ -1,0 +1,233 @@
+order_id,order_date,customer_name,product_name,category,quantity,unit_price
+ORD-1001,2026-04-01,Malabar Traders,USB-C Hub,Electronics,5,1299
+ORD-1002,2026-04-01,Periyar Foods,Notebook Pack,Stationery,9,349
+ORD-1003,2026-04-03,Malabar Traders,Desk Lamp,Home Office,6,1199
+ORD-1004,2026-04-05,Coastal Electronics,Notebook Pack,Stationery,7,349
+ORD-1005,2026-04-05,Kaveri Retail,Laptop Stand,Accessories,5,999
+ORD-1006,2026-04-05,Nila Supermart,Wireless Mouse,Electronics,1,799
+ORD-1007,2026-04-06,Coastal Electronics,USB-C Hub,Electronics,3,1299
+ORD-1008,2026-04-06,Periyar Foods,Mechanical Keyboard,Electronics,8,2499
+ORD-1009,2026-04-12,Malabar Traders,Mechanical Keyboard,Electronics,2,2499
+ORD-1010,2026-04-12,Periyar Foods,Notebook Pack,Stationery,1,349
+ORD-1011,2026-04-12,Periyar Foods,Notebook Pack,Stationery,8,349
+ORD-1012,2026-04-13,Kaveri Retail,Office Chair,Furniture,3,6499
+ORD-1013,2026-04-13,Kaveri Retail,Webcam HD,Electronics,6,1899
+ORD-1014,2026-04-13,Malabar Traders,Mechanical Keyboard,Electronics,10,2499
+ORD-1015,2026-04-14,Malabar Traders,Wireless Mouse,Electronics,4,799
+ORD-1016,2026-04-14,Malabar Traders,Wireless Mouse,Electronics,5,799
+ORD-1017,2026-04-14,Sahyadri Enterprises,USB-C Hub,Electronics,4,1299
+ORD-1018,2026-04-15,Periyar Foods,Notebook Pack,Stationery,1,349
+ORD-1019,2026-04-16,Nila Supermart,Desk Lamp,Home Office,8,1079
+ORD-1020,2026-04-17,Coastal Electronics,Wireless Mouse,Electronics,3,799
+ORD-1021,2026-04-18,Coastal Electronics,Notebook Pack,Stationery,6,314
+ORD-1022,2026-04-18,Green Leaf Stores,Wireless Mouse,Electronics,2,799
+ORD-1023,2026-04-21,Coastal Electronics,Mechanical Keyboard,Electronics,6,2499
+ORD-1024,2026-04-21,Malabar Traders,Notebook Pack,Stationery,4,349
+ORD-1025,2026-04-24,Malabar Traders,Notebook Pack,Stationery,9,314
+ORD-1026,2026-04-25,Kaveri Retail,Wireless Mouse,Electronics,2,799
+ORD-1027,2026-04-25,Kaveri Retail,Wireless Mouse,Electronics,4,799
+ORD-1028,2026-04-25,Malabar Traders,Desk Lamp,Home Office,5,1199
+ORD-1029,2026-04-25,Malabar Traders,Notebook Pack,Stationery,6,349
+ORD-1030,2026-04-25,Urban Cart,Desk Lamp,Home Office,10,1199
+ORD-1031,2026-05-02,Kaveri Retail,Desk Lamp,Home Office,6,1079
+ORD-1032,2026-05-03,Periyar Foods,Notebook Pack,Stationery,4,349
+ORD-1033,2026-05-05,Kaveri Retail,Desk Lamp,Home Office,9,1199
+ORD-1034,2026-05-07,Malabar Traders,Notebook Pack,Stationery,6,349
+ORD-1035,2026-05-08,Kaveri Retail,Laptop Stand,Accessories,9,899
+ORD-1036,2026-05-08,Sahyadri Enterprises,Desk Lamp,Home Office,2,1199
+ORD-1037,2026-05-09,Urban Cart,Notebook Pack,Stationery,5,349
+ORD-1038,2026-05-10,Kaveri Retail,Wireless Mouse,Electronics,9,719
+ORD-1039,2026-05-10,Nila Supermart,Desk Lamp,Home Office,2,1079
+ORD-1040,2026-05-11,Malabar Traders,Webcam HD,Electronics,9,1899
+ORD-1041,2026-05-12,Kaveri Retail,USB-C Hub,Electronics,9,1299
+ORD-1042,2026-05-13,Sahyadri Enterprises,Wireless Mouse,Electronics,1,799
+ORD-1043,2026-05-13,Urban Cart,Notebook Pack,Stationery,8,349
+ORD-1044,2026-05-14,Urban Cart,Desk Lamp,Home Office,4,1199
+ORD-1045,2026-05-15,Green Leaf Stores,Wireless Mouse,Electronics,2,719
+ORD-1046,2026-05-15,Malabar Traders,Mechanical Keyboard,Electronics,6,2249
+ORD-1047,2026-05-16,Urban Cart,Wireless Mouse,Electronics,9,799
+ORD-1048,2026-05-17,Kaveri Retail,Desk Lamp,Home Office,2,1199
+ORD-1049,2026-05-17,Malabar Traders,Desk Lamp,Home Office,2,1199
+ORD-1050,2026-05-18,Kaveri Retail,Mechanical Keyboard,Electronics,2,2499
+ORD-1051,2026-05-18,Nila Supermart,USB-C Hub,Electronics,5,1299
+ORD-1052,2026-05-19,Kaveri Retail,Webcam HD,Electronics,10,1709
+ORD-1053,2026-05-19,Periyar Foods,Mechanical Keyboard,Electronics,8,2499
+ORD-1054,2026-05-20,Urban Cart,Notebook Pack,Stationery,9,314
+ORD-1055,2026-05-20,Urban Cart,Office Chair,Furniture,1,6499
+ORD-1056,2026-05-21,Urban Cart,Notebook Pack,Stationery,2,349
+ORD-1057,2026-05-22,Periyar Foods,Laptop Stand,Accessories,5,999
+ORD-1058,2026-05-23,Kaveri Retail,Mechanical Keyboard,Electronics,3,2499
+ORD-1059,2026-05-24,Kaveri Retail,Notebook Pack,Stationery,4,349
+ORD-1060,2026-05-24,Urban Cart,Laptop Stand,Accessories,8,999
+ORD-1061,2026-05-27,Malabar Traders,Notebook Pack,Stationery,3,314
+ORD-1062,2026-05-27,Periyar Foods,Desk Lamp,Home Office,2,1199
+ORD-1063,2026-05-28,Kaveri Retail,USB-C Hub,Electronics,8,1299
+ORD-1064,2026-05-28,Urban Cart,USB-C Hub,Electronics,9,1169
+ORD-1065,2026-06-01,Malabar Traders,Desk Lamp,Home Office,7,1199
+ORD-1066,2026-06-01,Malabar Traders,Office Chair,Furniture,1,6499
+ORD-1067,2026-06-02,Kaveri Retail,Laptop Stand,Accessories,2,999
+ORD-1068,2026-06-03,Urban Cart,Desk Lamp,Home Office,10,1199
+ORD-1069,2026-06-04,Kaveri Retail,Wireless Mouse,Electronics,8,799
+ORD-1070,2026-06-07,Coastal Electronics,Notebook Pack,Stationery,6,349
+ORD-1071,2026-06-08,Green Leaf Stores,Office Chair,Furniture,1,6499
+ORD-1072,2026-06-08,Malabar Traders,Desk Lamp,Home Office,9,1199
+ORD-1073,2026-06-08,Malabar Traders,Notebook Pack,Stationery,2,349
+ORD-1074,2026-06-09,Kaveri Retail,Laptop Stand,Accessories,9,999
+ORD-1075,2026-06-09,Malabar Traders,Webcam HD,Electronics,6,1899
+ORD-1076,2026-06-10,Kaveri Retail,Desk Lamp,Home Office,1,1199
+ORD-1077,2026-06-10,Nila Supermart,Notebook Pack,Stationery,5,349
+ORD-1078,2026-06-10,Nila Supermart,Webcam HD,Electronics,6,1709
+ORD-1079,2026-06-10,Periyar Foods,Notebook Pack,Stationery,4,349
+ORD-1080,2026-06-11,Nila Supermart,Office Chair,Furniture,1,6499
+ORD-1081,2026-06-14,Coastal Electronics,USB-C Hub,Electronics,3,1299
+ORD-1082,2026-06-14,Green Leaf Stores,Webcam HD,Electronics,6,1899
+ORD-1083,2026-06-14,Green Leaf Stores,Wireless Mouse,Electronics,6,799
+ORD-1084,2026-06-14,Kaveri Retail,Notebook Pack,Stationery,9,314
+ORD-1085,2026-06-14,Periyar Foods,Wireless Mouse,Electronics,3,799
+ORD-1086,2026-06-15,Coastal Electronics,Laptop Stand,Accessories,3,999
+ORD-1087,2026-06-15,Coastal Electronics,Office Chair,Furniture,3,6499
+ORD-1088,2026-06-18,Kaveri Retail,Notebook Pack,Stationery,8,314
+ORD-1089,2026-06-18,Nila Supermart,Wireless Mouse,Electronics,8,799
+ORD-1090,2026-06-19,Malabar Traders,Wireless Mouse,Electronics,7,719
+ORD-1091,2026-06-21,Periyar Foods,Notebook Pack,Stationery,7,349
+ORD-1092,2026-06-21,Urban Cart,Wireless Mouse,Electronics,8,799
+ORD-1093,2026-06-22,Malabar Traders,USB-C Hub,Electronics,2,1299
+ORD-1094,2026-06-25,Kaveri Retail,USB-C Hub,Electronics,4,1169
+ORD-1095,2026-06-25,Sahyadri Enterprises,Webcam HD,Electronics,9,1899
+ORD-1096,2026-06-26,Periyar Foods,Notebook Pack,Stationery,4,349
+ORD-1097,2026-06-27,Kaveri Retail,Laptop Stand,Accessories,7,899
+ORD-1098,2026-06-27,Urban Cart,USB-C Hub,Electronics,4,1299
+ORD-1099,2026-06-28,Coastal Electronics,Mechanical Keyboard,Electronics,3,2499
+ORD-1100,2026-06-28,Kaveri Retail,Laptop Stand,Accessories,1,899
+ORD-1101,2026-06-28,Malabar Traders,Desk Lamp,Home Office,9,1199
+ORD-1102,2026-06-28,Nila Supermart,Webcam HD,Electronics,3,1899
+ORD-1103,2026-07-01,Malabar Traders,Mechanical Keyboard,Electronics,4,2499
+ORD-1104,2026-07-01,Malabar Traders,USB-C Hub,Electronics,8,1299
+ORD-1105,2026-07-01,Urban Cart,Webcam HD,Electronics,7,1899
+ORD-1106,2026-07-03,Nila Supermart,Notebook Pack,Stationery,1,349
+ORD-1107,2026-07-03,Nila Supermart,USB-C Hub,Electronics,7,1299
+ORD-1108,2026-07-04,Nila Supermart,USB-C Hub,Electronics,8,1299
+ORD-1109,2026-07-08,Coastal Electronics,Laptop Stand,Accessories,7,999
+ORD-1110,2026-07-08,Kaveri Retail,Wireless Mouse,Electronics,5,799
+ORD-1111,2026-07-08,Malabar Traders,Wireless Mouse,Electronics,3,799
+ORD-1112,2026-07-09,Coastal Electronics,Wireless Mouse,Electronics,10,799
+ORD-1113,2026-07-09,Kaveri Retail,Desk Lamp,Home Office,5,1199
+ORD-1114,2026-07-09,Kaveri Retail,Mechanical Keyboard,Electronics,6,2499
+ORD-1115,2026-07-09,Nila Supermart,Wireless Mouse,Electronics,6,799
+ORD-1116,2026-07-11,Kaveri Retail,Laptop Stand,Accessories,3,999
+ORD-1117,2026-07-11,Periyar Foods,USB-C Hub,Electronics,4,1299
+ORD-1118,2026-07-12,Kaveri Retail,Wireless Mouse,Electronics,1,799
+ORD-1119,2026-07-13,Coastal Electronics,Notebook Pack,Stationery,2,349
+ORD-1120,2026-07-13,Green Leaf Stores,Desk Lamp,Home Office,7,1199
+ORD-1121,2026-07-13,Kaveri Retail,Desk Lamp,Home Office,7,1199
+ORD-1122,2026-07-13,Sahyadri Enterprises,Webcam HD,Electronics,1,1899
+ORD-1123,2026-07-14,Malabar Traders,Laptop Stand,Accessories,5,999
+ORD-1124,2026-07-16,Coastal Electronics,Laptop Stand,Accessories,4,999
+ORD-1125,2026-07-16,Green Leaf Stores,Wireless Mouse,Electronics,4,799
+ORD-1126,2026-07-17,Urban Cart,Wireless Mouse,Electronics,7,799
+ORD-1127,2026-07-18,Coastal Electronics,Laptop Stand,Accessories,10,999
+ORD-1128,2026-07-19,Green Leaf Stores,USB-C Hub,Electronics,7,1299
+ORD-1129,2026-07-20,Periyar Foods,Desk Lamp,Home Office,10,1199
+ORD-1130,2026-07-23,Malabar Traders,Notebook Pack,Stationery,5,314
+ORD-1131,2026-07-23,Malabar Traders,Webcam HD,Electronics,4,1709
+ORD-1132,2026-07-24,Periyar Foods,Webcam HD,Electronics,4,1899
+ORD-1133,2026-07-25,Kaveri Retail,Laptop Stand,Accessories,8,999
+ORD-1134,2026-07-25,Kaveri Retail,Notebook Pack,Stationery,2,349
+ORD-1135,2026-07-25,Kaveri Retail,Webcam HD,Electronics,9,1899
+ORD-1136,2026-07-25,Periyar Foods,Laptop Stand,Accessories,6,999
+ORD-1137,2026-07-26,Nila Supermart,Wireless Mouse,Electronics,8,799
+ORD-1138,2026-07-28,Kaveri Retail,Desk Lamp,Home Office,5,1199
+ORD-1139,2026-08-01,Coastal Electronics,Wireless Mouse,Electronics,1,799
+ORD-1140,2026-08-01,Periyar Foods,Laptop Stand,Accessories,8,999
+ORD-1141,2026-08-01,Periyar Foods,Wireless Mouse,Electronics,2,799
+ORD-1142,2026-08-01,Urban Cart,Notebook Pack,Stationery,5,349
+ORD-1143,2026-08-02,Kaveri Retail,Notebook Pack,Stationery,2,349
+ORD-1144,2026-08-03,Malabar Traders,Wireless Mouse,Electronics,2,799
+ORD-1145,2026-08-04,Coastal Electronics,Wireless Mouse,Electronics,5,799
+ORD-1146,2026-08-04,Green Leaf Stores,Mechanical Keyboard,Electronics,6,2499
+ORD-1147,2026-08-04,Urban Cart,Mechanical Keyboard,Electronics,4,2499
+ORD-1148,2026-08-05,Green Leaf Stores,Mechanical Keyboard,Electronics,7,2499
+ORD-1149,2026-08-06,Urban Cart,USB-C Hub,Electronics,8,1299
+ORD-1150,2026-08-07,Nila Supermart,Laptop Stand,Accessories,3,999
+ORD-1151,2026-08-08,Urban Cart,Notebook Pack,Stationery,10,349
+ORD-1152,2026-08-09,Kaveri Retail,Notebook Pack,Stationery,6,314
+ORD-1153,2026-08-09,Nila Supermart,Laptop Stand,Accessories,8,999
+ORD-1154,2026-08-10,Coastal Electronics,Desk Lamp,Home Office,9,1199
+ORD-1155,2026-08-10,Coastal Electronics,Notebook Pack,Stationery,8,314
+ORD-1156,2026-08-11,Nila Supermart,Laptop Stand,Accessories,7,999
+ORD-1157,2026-08-13,Nila Supermart,Webcam HD,Electronics,1,1899
+ORD-1158,2026-08-14,Kaveri Retail,Webcam HD,Electronics,10,1899
+ORD-1159,2026-08-14,Nila Supermart,Webcam HD,Electronics,5,1709
+ORD-1160,2026-08-15,Malabar Traders,Wireless Mouse,Electronics,7,799
+ORD-1161,2026-08-16,Kaveri Retail,USB-C Hub,Electronics,2,1299
+ORD-1162,2026-08-16,Kaveri Retail,Webcam HD,Electronics,9,1899
+ORD-1163,2026-08-17,Kaveri Retail,Desk Lamp,Home Office,5,1199
+ORD-1164,2026-08-18,Kaveri Retail,Desk Lamp,Home Office,8,1079
+ORD-1165,2026-08-18,Malabar Traders,Mechanical Keyboard,Electronics,8,2249
+ORD-1166,2026-08-18,Malabar Traders,Mechanical Keyboard,Electronics,10,2499
+ORD-1167,2026-08-18,Malabar Traders,Wireless Mouse,Electronics,5,799
+ORD-1168,2026-08-18,Nila Supermart,Wireless Mouse,Electronics,9,799
+ORD-1169,2026-08-18,Urban Cart,Notebook Pack,Stationery,4,349
+ORD-1170,2026-08-19,Kaveri Retail,Laptop Stand,Accessories,6,999
+ORD-1171,2026-08-20,Kaveri Retail,Wireless Mouse,Electronics,10,799
+ORD-1172,2026-08-21,Coastal Electronics,Mechanical Keyboard,Electronics,3,2499
+ORD-1173,2026-08-24,Periyar Foods,USB-C Hub,Electronics,8,1299
+ORD-1174,2026-08-25,Coastal Electronics,Laptop Stand,Accessories,8,999
+ORD-1175,2026-08-25,Nila Supermart,Laptop Stand,Accessories,1,999
+ORD-1176,2026-08-25,Nila Supermart,USB-C Hub,Electronics,1,1299
+ORD-1177,2026-08-25,Nila Supermart,Webcam HD,Electronics,10,1899
+ORD-1178,2026-08-26,Nila Supermart,Notebook Pack,Stationery,5,349
+ORD-1179,2026-08-26,Periyar Foods,USB-C Hub,Electronics,4,1169
+ORD-1180,2026-08-27,Malabar Traders,Wireless Mouse,Electronics,5,799
+ORD-1181,2026-08-27,Periyar Foods,Mechanical Keyboard,Electronics,2,2499
+ORD-1182,2026-08-27,Periyar Foods,Office Chair,Furniture,2,6499
+ORD-1183,2026-09-02,Coastal Electronics,Mechanical Keyboard,Electronics,5,2499
+ORD-1184,2026-09-02,Malabar Traders,Office Chair,Furniture,2,6499
+ORD-1185,2026-09-03,Coastal Electronics,Laptop Stand,Accessories,5,999
+ORD-1186,2026-09-03,Coastal Electronics,USB-C Hub,Electronics,4,1299
+ORD-1187,2026-09-04,Malabar Traders,Desk Lamp,Home Office,3,1199
+ORD-1188,2026-09-04,Malabar Traders,Desk Lamp,Home Office,5,1199
+ORD-1189,2026-09-04,Nila Supermart,Notebook Pack,Stationery,1,314
+ORD-1190,2026-09-05,Nila Supermart,Notebook Pack,Stationery,3,314
+ORD-1191,2026-09-06,Malabar Traders,Desk Lamp,Home Office,10,1199
+ORD-1192,2026-09-07,Coastal Electronics,Webcam HD,Electronics,1,1709
+ORD-1193,2026-09-07,Nila Supermart,Desk Lamp,Home Office,6,1079
+ORD-1194,2026-09-08,Green Leaf Stores,Notebook Pack,Stationery,7,349
+ORD-1195,2026-09-08,Periyar Foods,Mechanical Keyboard,Electronics,7,2249
+ORD-1196,2026-09-08,Periyar Foods,USB-C Hub,Electronics,4,1299
+ORD-1197,2026-09-09,Malabar Traders,Wireless Mouse,Electronics,8,719
+ORD-1198,2026-09-11,Coastal Electronics,Desk Lamp,Home Office,8,1199
+ORD-1199,2026-09-11,Green Leaf Stores,Laptop Stand,Accessories,2,899
+ORD-1200,2026-09-11,Kaveri Retail,Wireless Mouse,Electronics,10,799
+ORD-1201,2026-09-12,Coastal Electronics,Notebook Pack,Stationery,9,349
+ORD-1202,2026-09-12,Coastal Electronics,Wireless Mouse,Electronics,5,799
+ORD-1203,2026-09-12,Periyar Foods,Desk Lamp,Home Office,3,1199
+ORD-1204,2026-09-13,Green Leaf Stores,Wireless Mouse,Electronics,7,799
+ORD-1205,2026-09-13,Nila Supermart,USB-C Hub,Electronics,4,1299
+ORD-1206,2026-09-14,Coastal Electronics,Laptop Stand,Accessories,5,999
+ORD-1207,2026-09-14,Malabar Traders,Wireless Mouse,Electronics,9,799
+ORD-1208,2026-09-15,Periyar Foods,USB-C Hub,Electronics,9,1299
+ORD-1209,2026-09-17,Nila Supermart,Notebook Pack,Stationery,3,349
+ORD-1210,2026-09-18,Malabar Traders,USB-C Hub,Electronics,5,1299
+ORD-1211,2026-09-19,Kaveri Retail,Notebook Pack,Stationery,1,349
+ORD-1212,2026-09-19,Malabar Traders,Laptop Stand,Accessories,5,999
+ORD-1213,2026-09-20,Nila Supermart,Desk Lamp,Home Office,1,1199
+ORD-1214,2026-09-20,Sahyadri Enterprises,Laptop Stand,Accessories,10,999
+ORD-1215,2026-09-21,Coastal Electronics,USB-C Hub,Electronics,8,1169
+ORD-1216,2026-09-22,Coastal Electronics,Notebook Pack,Stationery,3,349
+ORD-1217,2026-09-22,Green Leaf Stores,Notebook Pack,Stationery,3,349
+ORD-1218,2026-09-22,Kaveri Retail,Desk Lamp,Home Office,6,1079
+ORD-1219,2026-09-22,Malabar Traders,Notebook Pack,Stationery,5,349
+ORD-1220,2026-09-22,Nila Supermart,Wireless Mouse,Electronics,1,799
+ORD-1221,2026-09-24,Coastal Electronics,Desk Lamp,Home Office,2,1199
+ORD-1222,2026-09-24,Malabar Traders,Office Chair,Furniture,3,6499
+ORD-1223,2026-09-24,Nila Supermart,Desk Lamp,Home Office,5,1199
+ORD-1224,2026-09-24,Nila Supermart,Desk Lamp,Home Office,7,1199
+ORD-1225,2026-09-26,Malabar Traders,USB-C Hub,Electronics,7,1169
+ORD-1226,2026-09-26,Periyar Foods,Wireless Mouse,Electronics,7,719
+ORD-1227,2026-09-26,Urban Cart,USB-C Hub,Electronics,7,1299
+ORD-1228,2026-09-27,Coastal Electronics,Mechanical Keyboard,Electronics,4,2499
+ORD-1229,2026-09-27,Coastal Electronics,USB-C Hub,Electronics,4,1299
+ORD-1230,2026-09-27,Urban Cart,Office Chair,Furniture,2,6499
+ORD-1231,2026-09-28,Green Leaf Stores,Wireless Mouse,Electronics,8,719
+ORD-1232,2026-09-28,Kaveri Retail,Notebook Pack,Stationery,9,349
